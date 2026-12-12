@@ -19,12 +19,12 @@ It is designed as a starting point for learning **Infrastructure as Code (IaC)**
 The infrastructure consists of the following key components:
 
 - 1 EC2 instance:
-  - **AMI**: Ubuntu Server 24.04 LTS (HVM), SSD Volume Type.
-  - **Instance type**: t4g.micro.
-  - **Free Tier Eligible**: true.
-  - **Architecture**: arm64.
-  - **vCPUs**: 2.
-  - **Memory (GiB)**: 1.
+  - **AMI:** Ubuntu Server 24.04 LTS (HVM), SSD Volume Type.
+  - **Instance type:** t4g.micro.
+  - **Free Tier Eligible:** true.
+  - **Architecture:** arm64.
+  - **vCPUs:** 2.
+  - **Memory (GiB):** 1.
 
 ## :world_map: Architecture Diagram
 
@@ -48,12 +48,12 @@ graph TD
 
 ## :arrow_forward: How to Run
 
-**NOTE**: This project will deploy real resources into your AWS account.
+**NOTE:** This project will deploy real resources into your AWS account.
 Remember to delete created resources to avoid charges on your AWS account.
 
 ### Pre-requisites
 
-- Terraform installed (version v1.15.3 or higher recommended).
+- Terraform installed (version v1.17.3 or higher recommended).
 - AWS CLI configured with your credentials and default region.
 - An AWS account with permissions to create EC2 instances.
 
