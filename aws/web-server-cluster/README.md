@@ -21,12 +21,12 @@ This project aims to enable **Infrastructure as Code (IaC)** using Terraform, al
 The infrastructure consists of the following key components:
 
 - 3 EC2 instances:
-  - **AMI**: Ubuntu Server 24.04 LTS (HVM), SSD Volume Type.
-  - **Instance type**: t4g.micro.
-  - **Free Tier Eligible**: true.
-  - **Architecture**: arm64.
-  - **vCPUs**: 2.
-  - **Memory (GiB)**: 1.
+  - **AMI:** Ubuntu Server 24.04 LTS (HVM), SSD Volume Type.
+  - **Instance type:** t4g.micro.
+  - **Free Tier Eligible:** true.
+  - **Architecture:** arm64.
+  - **vCPUs:** 2.
+  - **Memory (GiB):** 1.
 - 1 Application Load Balancing (ALB).
 - 1 Auto Scaling Group (ASG).
 
@@ -47,12 +47,12 @@ graph TD
 
 ## :arrow_forward: How to Run
 
-**NOTE**: This example will deploy real resources into your AWS account.
+**NOTE:** This example will deploy real resources into your AWS account.
 Remember to delete created resources to avoid charges on your AWS account.
 
 ### Pre-requisites
 
-- Terraform installed (version v1.15.3 or higher recommended).
+- Terraform installed (version v1.17.3 or higher recommended).
 - AWS CLI configured with your credentials and default region.
 - An AWS account with permissions to create EC2 instances, Auto Scaling Group and Application Load Balancing.
 
