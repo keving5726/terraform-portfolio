@@ -37,22 +37,22 @@ The infrastructure consists of the following key components:
   - 3 security groups (ALB, Web Server and Database).
 - Database Module:
   - 1 RDS instance:
-    - **Instance type**: db.t4g.micro
-    - **Free Tier Eligible**: true.
-    - **Architecture**: arm64.
-    - **vCPUs**: 2.
-    - **Memory (GiB)**: 1.
-    - **Engine version**: MySQL 8.4.7.
-    - **Deployment**: Single-AZ DB instance deployment (1 instance).
+    - **Instance type:** db.t4g.micro
+    - **Free Tier Eligible:** true.
+    - **Architecture:** arm64.
+    - **vCPUs:** 2.
+    - **Memory (GiB):** 1.
+    - **Engine version:** MySQL 8.4.7.
+    - **Deployment:** Single-AZ DB instance deployment (1 instance).
 - Autoscaling Module:
   - 1 Launch template:
-    - **AMI**: Ubuntu Server 24.04 LTS (HVM), SSD Volume Type.
-    - **Instance type**: t3.micro.
-    - **Free Tier Eligible**: true.
-    - **Architecture**: x86_64.
-    - **vCPUs**: 2.
-    - **Memory (GiB)**: 1.
-    - **User data**: Cloud-init configuration.
+    - **AMI:** Ubuntu Server 24.04 LTS (HVM), SSD Volume Type.
+    - **Instance type:** t3.micro.
+    - **Free Tier Eligible:** true.
+    - **Architecture:** x86_64.
+    - **vCPUs:** 2.
+    - **Memory (GiB):** 1.
+    - **User data:** Cloud-init configuration.
   - 1 Application Load Balancer (ALB).
   - 1 Auto Scaling Group (ASG).
 
@@ -79,12 +79,12 @@ graph TD
 
 ## :arrow_forward: How to Run
 
-**NOTE**: This project will deploy real resources into your AWS account.
+**NOTE:** This project will deploy real resources into your AWS account.
 Remember to delete created resources to avoid charges on your AWS account.
 
 ### Pre-requisites
 
-- Terraform installed (version v1.15.3 or higher recommended).
+- Terraform installed (version v1.17.3 or higher recommended).
 - AWS CLI configured with your credentials and default region.
 - An AWS account with permissions to create EC2 instances, RDS instances, Auto Scaling group and Application Load Balancing.
 
