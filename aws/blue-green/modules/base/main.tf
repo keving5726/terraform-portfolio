@@ -27,7 +27,7 @@ resource "aws_resourcegroups_group" "blue_green" {
 
 module "vpc" {
   source  = "terraform-aws-modules/vpc/aws"
-  version = "6.6.1"
+  version = "6.9.0"
 
   name = "${var.namespace}-vpc"
   cidr = var.private_network_cidr
@@ -42,7 +42,7 @@ module "vpc" {
 
 module "alb_sg" {
   source  = "terraform-aws-modules/security-group/aws//modules/http-80"
-  version = "5.3.1"
+  version = "6.0.0"
 
   name            = "alb-sg"
   use_name_prefix = false
@@ -61,7 +61,7 @@ module "alb_sg" {
 
 module "blue_green_sg" {
   source  = "terraform-aws-modules/security-group/aws"
-  version = "5.3.1"
+  version = "6.0.0"
 
   name            = "blue-green-sg"
   use_name_prefix = false
@@ -86,7 +86,7 @@ module "blue_green_sg" {
 
 module "alb" {
   source  = "terraform-aws-modules/alb/aws"
-  version = "10.5.0"
+  version = "10.5.1"
 
   name                       = "blue-green-alb"
   load_balancer_type         = "application"
@@ -164,7 +164,7 @@ module "alb" {
 
 module "iam_role_instance_profile" {
   source  = "terraform-aws-modules/iam/aws//modules/iam-role"
-  version = "6.6.0"
+  version = "6.12.0"
 
   name                    = "${var.namespace}-instance-profile"
   use_name_prefix         = false
